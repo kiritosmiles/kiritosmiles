@@ -1,5 +1,3 @@
-# README
-
 # ⚔️ Hi, I'm Kirito_moe / 你好，我是 Kirito_moe
 
 > _Link Start!_ — 刀剑神域 × AI 前沿探索者 / SAO × AI Frontier Explorer
