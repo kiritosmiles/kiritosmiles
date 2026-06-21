@@ -24,7 +24,7 @@
 
 | 项目 Project                                                 | 简介 Description                                             |  状态 Status   |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | :------------: |
-| **情绪人格×香水 AI Agent**<br>Emotion × Personality Perfume AI | 基于 LLM + GraphRAG 的情绪驱动型香水推荐系统。三层记忆架构、意图感知上下文、Supervisor+Subagent 深度推理。<br>LLM + GraphRAG powered emotion-driven fragrance recommendation. 3-layer memory, intent-aware context, deep reasoning via Supervisor+Subagent. | 🏗️ Requirements |
+| **情绪人格×香水 AI Agent**<br>Emotion × Personality Perfume AI | 基于 LLM + GraphRAG 的情绪驱动型香水推荐系统。三层记忆架构、意图感知上下文、Supervisor+Subagent 深度推理。<br>LLM + GraphRAG powered emotion-driven fragrance recommendation. 3-layer memory, intent-aware context, deep reasoning via Supervisor+Subagent. | 🏗️ In Implementation |
 | **AI Town** | Go + Python 多人在线生活模拟游戏，RPG Maker 风格。每个角色为独立 LLM Agent (DeepSeekV4-pro)，1000×1000 Tile+Plot 双层地图，实时制世界，NPC 全量心跳模拟，货币+材料+证书三层经济，寿命制+子嗣继承，玩家议会立法。 <br>Go + Python multiplayer life-sim with RPG Maker aesthetics. Each character is an independent LLM agent (DeepSeekV4-pro). 1000×1000 tile+plot dual-layer map, real-time world, ~1500 NPC heartbeat simulation, currency+materials+certificates economy, lifespan+heir inheritance, player parliament legislation.| 🏗️ Design |
 
 ---
